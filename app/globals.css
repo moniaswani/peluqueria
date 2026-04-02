@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1f0a16;
+  --blush: #fdf2f8;
+  --pink-light: #fce7f3;
+  --pink: #ec4899;
+  --pink-dark: #be185d;
+  --pink-mid: #9d174d;
+  --border: #fbcfe8;
+  --text-mid: #831843;
+  --text-soft: #be185d;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Georgia, "Times New Roman", serif;
+}
